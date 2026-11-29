@@ -49,7 +49,7 @@ export default {
             attribute: 'presentValue',
             endpointNames: ['12'],
             valueMin: 700,
-            valueMax: 1200,
+            valueMax: 1000,
             valueStep: 10,
             unit: 'ppm',
             description: 'Порог жёлтой индикации CO2',
